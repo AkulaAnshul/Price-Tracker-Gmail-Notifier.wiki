@@ -1,5 +1,5 @@
-Welcome to the Price-Tracker-Gmail-Notifier wiki!
-How to Use:
+# Welcome to the Price-Tracker-Gmail-Notifier wiki!
+## How to Use:
 1. Clone the Repository
 Clone this repository to your local machine:
 
@@ -25,7 +25,7 @@ Copy code
 python track_price.py
 The script will check the price of the product at regular intervals and send an email when the price falls below the target.
 
-How it Works:
+## How it Works:
 The script fetches the webpage of the specified product using requests.
 It uses BeautifulSoup to parse the HTML and extract the price.
 It checks if the current price is below the target price, and if so, sends an email notification via Gmail using smtplib.
