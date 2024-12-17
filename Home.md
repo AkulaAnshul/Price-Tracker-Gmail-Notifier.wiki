@@ -37,3 +37,5 @@ python
 Copy code
 check_interval = 3600  # 1 hour in seconds
 Target Price: You can adjust the target_cost to whatever price you want to track.
+### Contact:
+For any issues, please open an issue on the GitHub repository or contact me at: akulaanshulrao@gmail.com.
